@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-indigo: #4f46e5;
+  --color-brand-indigo-dark: #3730a3;
+  --color-brand-violet: #7c3aed;
+  --color-brand-emerald: #059669;
+  --color-brand-amber: #d97706;
+  --color-brand-red: #dc2626;
+  --color-brand-slate: #64748b;
+  --color-brand-sky: #e0f2fe;
+}
